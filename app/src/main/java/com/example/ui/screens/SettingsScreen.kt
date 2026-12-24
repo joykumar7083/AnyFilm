@@ -1602,7 +1602,7 @@ fun SettingsScreen(
                 if (showSettingsTelegramDialog) {
                     TelegramJoinDialog(
                         onDismiss = { showSettingsTelegramDialog = false },
-                        telegramUrl = "https://t.me/AnyFilmOfficial"
+                        telegramUrl = "https://t.me/yuta_005"
                     )
                 }
 
@@ -1634,13 +1634,13 @@ fun SettingsScreen(
                                 Spacer(modifier = Modifier.width(12.dp))
                                 Column {
                                     Text(
-                                        text = "Join Telegram Channel",
+                                        text = "Developer Telegram",
                                         fontSize = 15.sp,
                                         color = TextPrimary,
                                         fontWeight = FontWeight.SemiBold
                                     )
                                     Text(
-                                        text = "Get early access, requests & updates",
+                                        text = "Contact YUTA 複",
                                         fontSize = 12.sp,
                                         color = TextSecondary
                                     )
@@ -1668,7 +1668,7 @@ fun SettingsScreen(
                                     try {
                                         val intent = android.content.Intent(
                                             android.content.Intent.ACTION_VIEW,
-                                            android.net.Uri.parse("https://anyfilm.pages.dev/")
+                                            android.net.Uri.parse("https://yutadev.cv")
                                         )
                                         intent.addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
                                         context.startActivity(intent)
@@ -1686,13 +1686,13 @@ fun SettingsScreen(
                             Spacer(modifier = Modifier.width(14.dp))
                             Column(modifier = Modifier.weight(1f)) {
                                 Text(
-                                    text = "Official Website",
+                                    text = "Developer Website",
                                     color = TextPrimary,
                                     fontSize = 15.sp,
                                     fontWeight = FontWeight.SemiBold
                                 )
                                 Text(
-                                    text = "Visit anyfilm.pages.dev",
+                                    text = "Visit yutadev.cv",
                                     color = TextSecondary,
                                     fontSize = 12.sp
                                 )
@@ -1791,7 +1791,7 @@ fun SettingsScreen(
                         Spacer(modifier = Modifier.width(14.dp))
                         Column(modifier = Modifier.weight(1f)) {
                             Text("Developer Profile", color = TextPrimary, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-                            Text("Meet the creator of NanoBox", color = TextSecondary, fontSize = 12.sp)
+                            Text("Meet YUTA 複 • Age 19", color = TextSecondary, fontSize = 12.sp)
                         }
                         Icon(Icons.Filled.ChevronRight, contentDescription = "Open developer profile", tint = TextSecondary)
                     }
@@ -1802,33 +1802,47 @@ fun SettingsScreen(
                         onDismissRequest = { showNanoBoxDeveloper = false },
                         containerColor = ObsidianCard,
                         icon = {
-                            Icon(Icons.Filled.Code, contentDescription = null, tint = CinematicRed, modifier = Modifier.size(34.dp))
+                            Icon(Icons.Filled.Code, contentDescription = null, tint = CinematicRed, modifier = Modifier.size(36.dp))
                         },
                         title = {
                             Text("NanoBox Developer", color = TextPrimary, fontWeight = FontWeight.Bold)
                         },
                         text = {
-                            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                                Text("Joy Kumar", color = TextPrimary, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
-                                Text("Independent Android app developer", color = TextSecondary, fontSize = 13.sp)
-                                Text("Building a smoother place for movies, anime and entertainment.", color = TextSecondary, fontSize = 12.sp)
+                            Column(verticalArrangement = Arrangement.spacedBy(9.dp)) {
+                                Text("YUTA 複", color = TextPrimary, fontSize = 19.sp, fontWeight = FontWeight.Bold)
+                                Text("Age 19 • Independent Developer", color = TextSecondary, fontSize = 13.sp)
+                                Text("Building NanoBox with a focus on a smooth, lightweight entertainment experience.", color = TextSecondary, fontSize = 12.sp)
+                                OutlinedButton(
+                                    onClick = {
+                                        try {
+                                            context.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://yutadev.cv")))
+                                        } catch (_: Exception) { }
+                                    },
+                                    modifier = Modifier.fillMaxWidth(),
+                                    border = BorderStroke(1.dp, CinematicRed.copy(alpha = 0.45f))
+                                ) {
+                                    Icon(Icons.Filled.Language, contentDescription = null, tint = CinematicRed)
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text("Developer Website", color = TextPrimary)
+                                }
+                                OutlinedButton(
+                                    onClick = {
+                                        try {
+                                            context.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://t.me/yuta_005")))
+                                        } catch (_: Exception) { }
+                                    },
+                                    modifier = Modifier.fillMaxWidth(),
+                                    border = BorderStroke(1.dp, CinematicRed.copy(alpha = 0.45f))
+                                ) {
+                                    Icon(Icons.Filled.Send, contentDescription = null, tint = CinematicRed)
+                                    Spacer(modifier = Modifier.width(8.dp))
+                                    Text("Telegram", color = TextPrimary)
+                                }
                             }
                         },
                         confirmButton = {
-                            TextButton(onClick = {
-                                showNanoBoxDeveloper = false
-                                try {
-                                    context.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://github.com/joykumar7083")))
-                                } catch (_: Exception) { }
-                            }) {
-                                Icon(Icons.Filled.Code, contentDescription = null, tint = CinematicRed)
-                                Spacer(modifier = Modifier.width(6.dp))
-                                Text("GitHub", color = CinematicRed)
-                            }
-                        },
-                        dismissButton = {
                             TextButton(onClick = { showNanoBoxDeveloper = false }) {
-                                Text("Close", color = TextSecondary)
+                                Text("Done", color = CinematicRed)
                             }
                         }
                     )
