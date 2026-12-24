@@ -119,8 +119,8 @@ fun SplashScreen(
 
     LaunchedEffect(isReady) {
         val startTime = System.currentTimeMillis()
-        val minDisplayTimeMs = 7000L // Guaranteed minimum 7-8s display
-        val maxWaitTimeMs = 8500L    // Maximum safety timeout (8.5 seconds)
+        val minDisplayTimeMs = 900L // Keep branding visible without delaying app startup
+        val maxWaitTimeMs = 3500L    // Safety timeout while providers initialize
 
         while (isActive) {
             val elapsed = System.currentTimeMillis() - startTime
@@ -142,9 +142,9 @@ fun SplashScreen(
             .background(
                 Brush.verticalGradient(
                     colors = listOf(
-                        Color(0xFF140204),
+                        ObsidianCard,
                         ObsidianDark,
-                        Color(0xFF07080D)
+                        ObsidianDark
                     )
                 )
             ),
@@ -159,7 +159,7 @@ fun SplashScreen(
         ) {
             // Standalone App Logo sitting cleanly on dark background
             androidx.compose.foundation.Image(
-                painter = painterResource(id = R.drawable.ic_popup_logo),
+                painter = painterResource(id = R.drawable.ic_launcher_foreground),
                 contentDescription = "NanoBox Logo",
                 modifier = Modifier.size(110.dp)
             )
