@@ -192,6 +192,20 @@ fun SettingsScreen(
                 horizontalAlignment = Alignment.Start,
                 verticalArrangement = Arrangement.Top
             ) {
+                Text(
+                    text = "YOUR SPACE",
+                    color = TextPrimary,
+                    fontSize = 25.sp,
+                    fontWeight = FontWeight.ExtraBold,
+                    letterSpacing = 1.1.sp,
+                    modifier = Modifier.padding(start = 4.dp, top = 2.dp, bottom = 14.dp)
+                )
+                Text(
+                    text = "Manage your NanoBox experience",
+                    color = TextSecondary,
+                    fontSize = 12.sp,
+                    modifier = Modifier.padding(start = 4.dp, bottom = 18.dp)
+                )
                 // Section 1: Hero Profile Card
                 Card(
                     modifier = Modifier
