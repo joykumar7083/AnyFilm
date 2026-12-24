@@ -823,7 +823,7 @@ fun DownloadScreen(viewModel: MovieViewModel) {
         } else {
             Column(modifier = Modifier.fillMaxSize()) {
                 Text(
-                    text = "My Downloads",
+                    text = "MY DOWNLOADS",
                     color = TextPrimary,
                     fontSize = 24.sp,
                     fontWeight = FontWeight.Bold,
