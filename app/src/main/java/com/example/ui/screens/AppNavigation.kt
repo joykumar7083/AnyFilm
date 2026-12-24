@@ -961,8 +961,8 @@ fun MainContent(viewModel: MovieViewModel) {
             bottomBar = {
                 if (!showMusicShell && viewModel.playInfo == null && viewModel.playingDownloadedFile == null && !viewModel.isLiveTvPlaying) {
                     NavigationBar(
-                        containerColor = ObsidianDark,
-                        tonalElevation = 8.dp
+                        containerColor = ObsidianCard,
+                        tonalElevation = 0.dp
                     ) {
                         if (!isForceUpdateActive) {
                             NavigationBarItem(
