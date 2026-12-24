@@ -1597,6 +1597,7 @@ fun SettingsScreen(
 
                 // Group 3: Community & Updates
                 var showSettingsTelegramDialog by remember { mutableStateOf(false) }
+                var showNanoBoxDeveloper by remember { mutableStateOf(false) }
 
                 if (showSettingsTelegramDialog) {
                     TelegramJoinDialog(
@@ -1766,6 +1767,71 @@ fun SettingsScreen(
                             }
                         }
                     }
+
+                    HorizontalDivider(
+                        color = Color.White.copy(alpha = 0.06f),
+                        thickness = 1.dp,
+                        modifier = Modifier.padding(horizontal = 14.dp)
+                    )
+
+                    // NanoBox developer profile entry
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable { showNanoBoxDeveloper = true }
+                            .padding(14.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.Code,
+                            contentDescription = "Developer profile",
+                            tint = CinematicRed,
+                            modifier = Modifier.size(22.dp)
+                        )
+                        Spacer(modifier = Modifier.width(14.dp))
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text("Developer Profile", color = TextPrimary, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                            Text("Meet the creator of NanoBox", color = TextSecondary, fontSize = 12.sp)
+                        }
+                        Icon(Icons.Filled.ChevronRight, contentDescription = "Open developer profile", tint = TextSecondary)
+                    }
+                }
+
+                if (showNanoBoxDeveloper) {
+                    AlertDialog(
+                        onDismissRequest = { showNanoBoxDeveloper = false },
+                        containerColor = ObsidianCard,
+                        icon = {
+                            Icon(Icons.Filled.Code, contentDescription = null, tint = CinematicRed, modifier = Modifier.size(34.dp))
+                        },
+                        title = {
+                            Text("NanoBox Developer", color = TextPrimary, fontWeight = FontWeight.Bold)
+                        },
+                        text = {
+                            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                                Text("Joy Kumar", color = TextPrimary, fontSize = 17.sp, fontWeight = FontWeight.SemiBold)
+                                Text("Independent Android app developer", color = TextSecondary, fontSize = 13.sp)
+                                Text("Building a smoother place for movies, anime and entertainment.", color = TextSecondary, fontSize = 12.sp)
+                            }
+                        },
+                        confirmButton = {
+                            TextButton(onClick = {
+                                showNanoBoxDeveloper = false
+                                try {
+                                    context.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse("https://github.com/joykumar7083")))
+                                } catch (_: Exception) { }
+                            }) {
+                                Icon(Icons.Filled.Code, contentDescription = null, tint = CinematicRed)
+                                Spacer(modifier = Modifier.width(6.dp))
+                                Text("GitHub", color = CinematicRed)
+                            }
+                        },
+                        dismissButton = {
+                            TextButton(onClick = { showNanoBoxDeveloper = false }) {
+                                Text("Close", color = TextSecondary)
+                            }
+                        }
+                    )
                 }
 
                 if (showProviderDialog) {
