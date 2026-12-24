@@ -2,14 +2,14 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Cinematic Obsidian Theme Colors
-val ObsidianDark = Color(0xFF090A10)
-val ObsidianCard = Color(0xFF141622)
-val CinematicRed = Color(0xFFE50914)
-val CrimsonRed = Color(0xFFB81D24)
-val AccentAmber = Color(0xFFFF8C00)
-val TextPrimary = Color(0xFFF5F5F7)
-val TextSecondary = Color(0xFF9E9EAF)
+// NanoBox premium navy and electric-blue palette
+val ObsidianDark = Color(0xFF080D1A)
+val ObsidianCard = Color(0xFF111C33)
+val CinematicRed = Color(0xFF278BFF) // Kept name for source compatibility; brand accent is blue.
+val CrimsonRed = Color(0xFF1768D2)
+val AccentAmber = Color(0xFF54C8FF)
+val TextPrimary = Color(0xFFF5F8FF)
+val TextSecondary = Color(0xFF9AAAC4)
 
 // Legacy compatibility
 val Purple80 = Color(0xFFD0BCFF)
