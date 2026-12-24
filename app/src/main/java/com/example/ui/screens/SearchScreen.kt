@@ -195,8 +195,21 @@ fun SearchScreen(viewModel: MovieViewModel) {
         modifier = Modifier
             .fillMaxSize()
             .background(ObsidianDark)
-            .padding(16.dp)
+            .padding(horizontal = 18.dp, vertical = 20.dp)
     ) {
+        Text(
+            text = "DISCOVER",
+            color = TextPrimary,
+            fontSize = 25.sp,
+            fontWeight = FontWeight.ExtraBold,
+            letterSpacing = 1.2.sp
+        )
+        Text(
+            text = "Find your next favourite story",
+            color = TextSecondary,
+            fontSize = 12.sp,
+            modifier = Modifier.padding(top = 3.dp, bottom = 14.dp)
+        )
         OutlinedTextField(
             value = searchInput,
             onValueChange = {
