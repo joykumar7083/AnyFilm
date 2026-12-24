@@ -1030,7 +1030,7 @@ fun SettingsScreen(
                                                     fontSize = 14.sp,
                                                     fontWeight = if (isPhoneSelected) FontWeight.SemiBold else FontWeight.Normal
                                                 )
-                                                val sub = if (internalFree.isNotEmpty()) "Movies/AnyFilm ($internalFree)" else "Movies/AnyFilm"
+                                                val sub = if (internalFree.isNotEmpty()) "Movies/NanoBox ($internalFree)" else "Movies/NanoBox"
                                                 Text(sub, color = TextSecondary, fontSize = 11.sp)
                                             }
                                         }
