@@ -249,7 +249,7 @@ fun SearchScreen(viewModel: MovieViewModel) {
                 focusedBorderColor = CinematicRed,
                 unfocusedBorderColor = Color.Transparent
             ),
-            shape = RoundedCornerShape(12.dp),
+            shape = RoundedCornerShape(18.dp),
             singleLine = true,
             modifier = Modifier
                 .fillMaxWidth()
