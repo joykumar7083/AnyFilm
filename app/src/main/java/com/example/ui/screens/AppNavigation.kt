@@ -160,7 +160,7 @@ fun SplashScreen(
             // Standalone App Logo sitting cleanly on dark background
             androidx.compose.foundation.Image(
                 painter = painterResource(id = R.drawable.ic_popup_logo),
-                contentDescription = "AnyFilm Logo",
+                contentDescription = "NanoBox Logo",
                 modifier = Modifier.size(110.dp)
             )
 
@@ -169,9 +169,9 @@ fun SplashScreen(
             // Cinematic App Title
             Text(
                 text = buildAnnotatedString {
-                    append("ANY")
-                    withStyle(SpanStyle(color = Color(0xFFFF2A6D))) {
-                        append("FILM")
+                    append("NANO")
+                    withStyle(SpanStyle(color = Color(0xFF278BFF))) {
+                        append("BOX")
                     }
                 },
                 fontSize = 24.sp,
@@ -183,7 +183,7 @@ fun SplashScreen(
             Spacer(modifier = Modifier.height(6.dp))
 
             Text(
-                text = "Stream Endless Cinema",
+                text = "Movies • Anime • Series • Music",
                 fontSize = 12.sp,
                 fontWeight = FontWeight.Normal,
                 letterSpacing = 1.5.sp,
