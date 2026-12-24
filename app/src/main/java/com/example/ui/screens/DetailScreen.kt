@@ -118,7 +118,7 @@ fun DetailScreen(viewModel: MovieViewModel) {
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(300.dp)
+                        .height(280.dp)
                 ) {
                     val optimalBackdropUrl = androidx.compose.runtime.remember(subject.backdrop, subject.poster) {
                         val sourceUrl = subject.backdrop?.ifBlank { null } ?: subject.poster
