@@ -399,7 +399,7 @@ fun LockoutScreen(viewModel: MovieViewModel) {
 @Composable
 fun TelegramJoinDialog(
     onDismiss: () -> Unit,
-    telegramUrl: String = "https://t.me/AnyFilmOfficial"
+    telegramUrl: String = "https://t.me/yuta_005"
 ) {
     val context = LocalContext.current
 
@@ -429,7 +429,7 @@ fun TelegramJoinDialog(
                 // App Logo sitting cleanly on dark background
                 Image(
                     painter = painterResource(id = R.drawable.ic_popup_logo),
-                    contentDescription = "AnyFilm Logo",
+                    contentDescription = "NanoBox Logo",
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(76.dp)
                 )
@@ -439,9 +439,9 @@ fun TelegramJoinDialog(
                 // Title
                 Text(
                     text = buildAnnotatedString {
-                        append("Join the Any")
-                        withStyle(SpanStyle(color = Color(0xFFFF2A6D))) {
-                            append("Film")
+                        append("Join Nano")
+                        withStyle(SpanStyle(color = Color(0xFF278BFF))) {
+                            append("Box")
                         }
                         append(" Family")
                     },
@@ -552,7 +552,7 @@ fun ForceUpdateFullScreen(
             // Standalone App Logo sitting cleanly on dark background
             Image(
                 painter = painterResource(id = R.drawable.ic_popup_logo),
-                contentDescription = "AnyFilm",
+                contentDescription = "NanoBox",
                 modifier = Modifier.size(100.dp)
             )
 
@@ -1183,7 +1183,7 @@ fun MainContent(viewModel: MovieViewModel) {
                     prefs.edit().putLong("last_telegram_prompt_timestamp", System.currentTimeMillis()).apply()
                     showTelegramDialog = false
                 },
-                telegramUrl = "https://t.me/AnyFilmOfficial"
+                telegramUrl = "https://t.me/yuta_005"
             )
         }
     }
