@@ -130,6 +130,47 @@ fun HomeScreen(viewModel: MovieViewModel) {
                 .fillMaxSize()
                 .background(ObsidianDark)
         ) {
+            item {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(ObsidianDark)
+                        .padding(start = 20.dp, end = 20.dp, top = 18.dp, bottom = 12.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text(
+                            text = "NANOBOX",
+                            fontSize = 22.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            letterSpacing = 2.2.sp,
+                            color = TextPrimary
+                        )
+                        Text(
+                            text = "YOUR WORLD OF ENTERTAINMENT",
+                            fontSize = 9.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            letterSpacing = 1.4.sp,
+                            color = TextSecondary
+                        )
+                    }
+                    Surface(
+                        shape = RoundedCornerShape(50),
+                        color = ObsidianCard,
+                        border = BorderStroke(1.dp, CinematicRed.copy(alpha = 0.35f))
+                    ) {
+                        Text(
+                            text = "●  PREMIUM EXPERIENCE",
+                            modifier = Modifier.padding(horizontal = 11.dp, vertical = 8.dp),
+                            fontSize = 9.sp,
+                            fontWeight = FontWeight.Bold,
+                            letterSpacing = 0.6.sp,
+                            color = AccentAmber
+                        )
+                    }
+                }
+            }
             // Hero Slider/Banner Section (Auto-cycling Carousel)
             if (bannerMovies.isNotEmpty()) {
                 item {
