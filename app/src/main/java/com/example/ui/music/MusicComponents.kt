@@ -29,9 +29,9 @@ import com.example.data.local.MusicPlaylistTrackEntity
 import com.example.data.model.MusicTrack
 import com.example.music.MusicPlayerController
 
-val SpotifyGreen = Color(0xFF1DB954)
-val MusicSurfaceDark = Color(0xFF121212)
-val MusicCardDark = Color(0xFF1E1E24)
+val SpotifyGreen = Color(0xFF278BFF)
+val MusicSurfaceDark = Color(0xFF080D1A)
+val MusicCardDark = Color(0xFF111C33)
 const val ANYFILM_DOWNLOAD_URL = "https://anyfilm.pages.dev/"
 
 fun shareMusicTrack(context: android.content.Context, track: MusicTrack) {
